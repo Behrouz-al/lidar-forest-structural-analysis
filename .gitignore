@@ -1,0 +1,35 @@
+# LiDAR point cloud data
+*.las
+*.laz
+*.e57
+*.ply
+*.pcd
+*.xyz
+*.bin
+
+# Local datasets
+/data/*
+!/data/README.md
+
+# Generated outputs
+/outputs/
+cloth_nodes.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDE and local settings
+.vscode/
+.idea/
+.env
+.env.*
+
+# Temporary files
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
