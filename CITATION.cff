@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this project, cite the revision used and the applicable upstream and scientific references listed in the README."
+type: software
+title: "LiDAR Forest Structural Analysis"
+license: GPL-3.0-only
+authors:
+  - family-names: "Behrouz"
+    given-names: "Ali"
+keywords:
+  - LiDAR
+  - point clouds
+  - individual-tree segmentation
+  - Cut Pursuit
+  - forest structure
